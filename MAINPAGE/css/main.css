@@ -1,0 +1,170 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  font-size: 14px;
+}
+.v1_2 {
+  width: 100%;
+  height: 1117px;
+  background: rgba(255,115,0,1);
+  opacity: 1;
+  position: relative;
+  top: 0px;
+  left: 0px;
+  overflow: hidden;
+}
+.v1_13 {
+  width: 900px;
+  height: 100%;
+  background: url("../images/v1_13.png");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  opacity: 1;
+  position: absolute;
+  top: 228px;
+  left: 819px;
+  border-top-left-radius: 205px;
+  border-top-right-radius: 205px;
+  border-bottom-left-radius: 205px;
+  border-bottom-right-radius: 205px;
+  overflow: hidden;
+}
+.v1_47 {
+  width: 805px;
+  color: rgba(255,255,255,1);
+  position: absolute;
+  top: 362px;
+  left: 106px;
+  font-family: Squada One;
+  font-weight: Regular;
+  font-size: 90px;
+  opacity: 1;
+  text-align: center;
+}
+.v1_49 {
+  width: 722px;
+  color: rgba(255,255,255,1);
+  position: absolute;
+  top: 514px;
+  left: 148px;
+  font-family: League Spartan;
+  font-weight: Regular;
+  font-size: 64px;
+  opacity: 1;
+  text-align: center;
+}
+.v8_24 {
+  width: 474px;
+  height: 132px;
+  background: url("../images/v8_24.png");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  opacity: 1;
+  position: absolute;
+  top: 670px;
+  left: 249px;
+  overflow: hidden;
+}
+.v1_40 {
+  width: 474px;
+  height: 132px;
+  background: rgba(255,255,255,1);
+  opacity: 1;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  border-top-left-radius: 50px;
+  border-top-right-radius: 50px;
+  border-bottom-left-radius: 50px;
+  border-bottom-right-radius: 50px;
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+}
+.v1_41 {
+  width: 105px;
+  height: 110px;
+  background: rgba(255,115,0,1);
+  opacity: 1;
+  position: absolute;
+  top: 11px;
+  left: 20px;
+  border-radius: 50%;
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+.v1_42 {
+  width: 286px;
+  color: rgba(255,115,0,1);
+  position: absolute;
+  top: 31px;
+  left: 154px;
+  font-family: Squada One;
+  font-weight: Regular;
+  font-size: 70px;
+  opacity: 1;
+  text-align: center;
+}
+.name {
+  color: #fff;
+}
+.v8_25 {
+  width: 492px;
+  color: rgba(255,255,255,1);
+  position: absolute;
+  top: 107px;
+  left: 135px;
+  text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  font-family: Titan One;
+  font-weight: Regular;
+  font-size: 150px;
+  opacity: 1;
+  text-align: left;
+}
+.v10_16 {
+  width: 170px;
+  height: 133px;
+  background: url("../images/v10_16.png");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  opacity: 1;
+  position: absolute;
+  top: 159px;
+  left: 605px;
+  overflow: hidden;
+}
+.v1_15 {
+  width: 100%;
+  height: 645px;
+  background: rgba(255,255,255,1);
+  opacity: 1;
+  position: absolute;
+  top: 559px;
+  left: 205px;
+  border: 1px solid rgba(255,255,255,1);
+}
+{
+/* V1 */
+
+position: absolute;
+width: 1963px;
+height: 645px;
+left: -205px;
+top: 559px;
+
+background: url(".../images/V1.png");
+border: 1px solid #FFFFFF;
+}
+{
+/* image */
+
+position: absolute;
+width: 92.5px;
+height: 96px;
+left: 275px;
+top: 688px;
+
+background: url(".../images/image.png");
+}

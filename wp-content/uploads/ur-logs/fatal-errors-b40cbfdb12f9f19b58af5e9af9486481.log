@@ -1,0 +1,1628 @@
+2025-08-12T12:59:36+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T12:59:36+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T13:03:58+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T13:03:58+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T13:08:53+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T13:08:53+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T13:13:58+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T13:13:58+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T13:19:31+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T13:19:31+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T13:24:25+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T13:24:25+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T13:29:40+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T13:29:40+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T13:34:49+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T13:34:49+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T13:38:55+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T13:38:55+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T13:43:49+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T13:43:49+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T13:49:34+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T13:49:34+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T14:09:27+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T14:09:27+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T15:11:37+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T15:11:37+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T15:14:31+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T15:14:31+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T15:19:45+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T15:19:45+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T15:23:47+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T15:23:47+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T15:30:05+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T15:30:05+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T15:34:54+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T15:34:54+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T15:39:05+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T15:39:05+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T15:44:46+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T15:44:46+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T15:48:47+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T15:48:47+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T15:53:54+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T15:53:54+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T16:00:10+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T16:00:10+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T16:03:49+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T16:03:49+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T16:08:52+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T16:08:52+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T16:18:25+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T16:18:25+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T16:19:36+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T16:19:36+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T16:34:54+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T16:34:54+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T16:39:36+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T16:39:36+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T16:44:40+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T16:44:40+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T16:48:58+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T16:48:58+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T16:53:48+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T16:53:48+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T17:01:53+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T17:01:53+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T17:03:58+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T17:03:58+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T17:09:12+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T17:09:12+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T17:14:59+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T17:14:59+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T17:20:15+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T17:20:15+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T17:23:42+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T17:23:42+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T17:33:42+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T17:33:42+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T17:38:50+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T17:38:50+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T17:44:23+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T17:44:23+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T17:49:37+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T17:49:37+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T23:04:44+00:00 CRITICAL Maximum execution time of 120 seconds exceeded in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\woocommerce\vendor\jetpack-autoloader\class-php-autoloader.php on line 103
+
+2025-08-12T23:04:44+00:00 CRITICAL Maximum execution time of 120 seconds exceeded in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\woocommerce\vendor\jetpack-autoloader\class-php-autoloader.php on line 103
+
+2025-08-12T23:04:59+00:00 CRITICAL Maximum execution time of 120 seconds exceeded in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\woocommerce\src\Internal\Admin\SystemStatusReport.php on line 9
+
+2025-08-12T23:04:59+00:00 CRITICAL Maximum execution time of 120 seconds exceeded in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\woocommerce\src\Internal\Admin\SystemStatusReport.php on line 9
+
+2025-08-12T23:09:18+00:00 CRITICAL Maximum execution time of 120 seconds exceeded in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\premium-addons-pro\modules\premium-section-blob\module.php on line 18
+
+2025-08-12T23:09:18+00:00 CRITICAL Maximum execution time of 120 seconds exceeded in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\premium-addons-pro\modules\premium-section-blob\module.php on line 18
+
+2025-08-12T23:20:23+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T23:20:23+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T23:20:35+00:00 CRITICAL Maximum execution time of 120 seconds exceeded in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\premium-addons-for-elementor\widgets\dep\pa-pins-handler.php on line 8
+
+2025-08-12T23:20:35+00:00 CRITICAL Maximum execution time of 120 seconds exceeded in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\premium-addons-for-elementor\widgets\dep\pa-pins-handler.php on line 8
+
+2025-08-12T23:22:41+00:00 CRITICAL Maximum execution time of 120 seconds exceeded in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\pro-elements\modules\forms\widgets\login.php on line 13
+
+2025-08-12T23:22:41+00:00 CRITICAL Maximum execution time of 120 seconds exceeded in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\pro-elements\modules\forms\widgets\login.php on line 13
+
+2025-08-12T23:25:23+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T23:25:23+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T23:30:41+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T23:30:41+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T23:34:11+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T23:34:11+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T23:42:59+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T23:42:59+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T23:49:02+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-12T23:49:02+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-13T02:26:30+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-13T02:26:30+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-13T02:29:04+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-13T02:29:04+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-13T02:35:36+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-13T02:35:36+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-13T02:39:40+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-13T02:39:40+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-13T02:44:46+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-13T02:44:46+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-13T02:49:37+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-13T02:49:37+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-13T02:55:26+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-13T02:55:26+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-13T02:58:45+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-13T02:58:45+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-13T03:04:13+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-13T03:04:13+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-13T03:08:55+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-13T03:08:55+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-13T03:14:20+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-13T03:14:20+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-13T03:18:47+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-13T03:18:47+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-13T03:24:22+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-13T03:24:22+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-13T03:29:12+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-13T03:29:12+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-13T03:34:33+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-13T03:34:33+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-13T03:39:19+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-13T03:39:19+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-13T03:44:34+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-13T03:44:34+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-13T03:50:21+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-13T03:50:21+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-13T03:54:19+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+
+2025-08-13T03:54:19+00:00 CRITICAL Uncaught Error: Class "ZipArchive" not found in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php:57
+Stack trace:
+#0 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php(29): Solace_Import_Elementor_Process->import_elementor_kit('petopia')
+#1 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(531): Solace_Import_Elementor_Process->task(Array)
+#2 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\classes\wp-background-process.php(350): XWP_Background_Process->handle()
+#3 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(324): XWP_Background_Process->maybe_handle('')
+#4 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#7 {main}
+  thrown in D:\Setups\xampp\htdocs\Wordpress\wordpress\wp-content\plugins\solace-extra\admin\import.php on line 57
+

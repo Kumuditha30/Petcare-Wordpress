@@ -1,0 +1,1 @@
+2025-08-11T13:56:01+00:00 ERROR Failed to handle the log: Class "Automattic\WooCommerce\Database\Migrations\CustomOrderTable\PostToOrderTableMigrator" not found
